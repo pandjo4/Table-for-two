@@ -32,3 +32,12 @@ Socket.IO koristi WebSocket uz fallback transport. Stanje partija trenutno živi
 - 12 Michelin ciljeva u 6 grupa; najviše jedna zvjezdica po grupi.
 - Pobjeda na 50 reputacije ili 3 Michelinove zvjezdice.
 - Validacija poteza na serveru; neuspjela akcija ne troši potez.
+
+## Novo u ovoj verziji
+
+- Reconnect: igrač se automatski vraća u sobu nakon gašenja ekrana, refresha ili pada veze.
+- Prekinuti igrači se preskaču u redoslijedu; prazne sobe se brišu nakon sat vremena.
+- Ruke protivnika više nisu vidljive u mrežnom prometu.
+- Popravljena gradnja mjesta, duplirana unapređenja i draw na punoj ruci.
+- Mobilni raspored: akcije i karte u ruci su jedna do druge; dodirni igrača da vidiš njegov restoran.
+- `render.yaml` + `/health` za Render. Free plan zaspi nakon neaktivnosti, pa se sobe tada brišu.
